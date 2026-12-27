@@ -1,0 +1,24 @@
+# Build artifacts
+*.tar.gz
+*.zip
+*.bin
+*.so
+*.dist/
+*.build/
+*.onefile-build/
+
+# Local configuration and data
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.key
+*.pem
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*~

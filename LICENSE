@@ -1,0 +1,51 @@
+Koryvel Licensing
+=================
+
+This project uses two licenses, depending on the component.
+
+1. Installer and management scripts
+-----------------------------------
+
+The MIT License below applies to install.sh and the koryvel management CLI.
+
+MIT License
+
+Copyright (c) 2026 Koryvel
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+2. Compiled release binaries and bundled panel interface
+--------------------------------------------------------
+
+Copyright (c) 2026 Koryvel. All rights reserved.
+
+The compiled Koryvel panel binaries and the bundled panel web interface are
+proprietary software. You may download and run unmodified official releases to
+operate Koryvel on servers you administer. Except as permitted by applicable
+law or by prior written permission from Koryvel, you may not copy, modify,
+redistribute, sublicense, decompile, disassemble, or reverse engineer these
+components, or extract their source code.
+
+THE PROPRIETARY SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+IN NO EVENT SHALL THE COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+Third-party components included in or installed alongside Koryvel, including
+Xray-core and open-source libraries and fonts, remain subject to their
+respective licenses.
